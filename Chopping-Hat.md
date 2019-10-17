@@ -2,9 +2,9 @@ The **Chopping Hat** is a useful helmet which let you chop faster.
 
 # Effects
 
-When on head chopping with an axe is 20% faster. It is stackable with axe enchantments and effects from potions.
+When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% faster. It is stackable with [axe enchantments](https://minecraft.gamepedia.com/Axe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
-**Planned:** The helmet has no armor. 
+**Planned:** The hat has no armor. 
 
 # Crafting
 
