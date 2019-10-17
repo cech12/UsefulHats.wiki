@@ -2,19 +2,25 @@ The **Aquanaut Helmet** is a useful helmet which gives you a better view and let
 
 # Effects
 
-When on head you get Conduit Power effect for 1 minute. But you have a limited view, because  a gui overlay is rendered like with a pumpkin on head. 
+![Conduit Power (1 min)](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect0.png)
+When on head you get Conduit Power effect for 1 minute. 
+
+![GUI Overlay](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect1.png)
+But you have a limited view, because a GUI overlay is rendered like with a pumpkin on head. 
 
 **Planned:** The helmet has no armor. 
 
 # Crafting
 
-To craft the **Aquanaut Helmet** you need a Turtle Helmet, a Glass Pane and four Scutes. 
+![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/crafting.png)
 
-Collecting a Turtle Helmet unlocks the recipe in vanilla recipe book.
+To craft the **Aquanaut Helmet** you need a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell), a [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane) and four [Scutes](https://minecraft.gamepedia.com/Scute). 
+
+Collecting a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell) unlocks the recipe in vanilla recipe book.
 
 # Repairing
 
-For repairing you need Scute. 
+For repairing you need [Scute](https://minecraft.gamepedia.com/Scute). 
 
 # Durability
 
