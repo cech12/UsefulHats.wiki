@@ -22,6 +22,8 @@ For repairing you need [Strings](https://minecraft.gamepedia.com/String).
 
 # Durability
 
+**Planned:** The **Stocking Cap** gets randomly damage. When on head at every tick is a 0,1% chance to loose one durability point. So in average it looses every 50 seconds one durability point.
+
 **Planned:** The hat gets no damage when player is attacked. 
 
 # Known bugs and issues
