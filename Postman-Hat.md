@@ -1,6 +1,6 @@
 ![Postman Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/main.png)
 
-The **Postman Hat** is a useful helmet which lets you move faster.
+The **Postman Hat** is a useful hat which lets you move faster.
 
 # Effects
 
