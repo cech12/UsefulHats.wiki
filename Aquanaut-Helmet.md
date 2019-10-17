@@ -1,3 +1,5 @@
+![Aquanaut Helmet](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/main.png)
+
 The **Aquanaut Helmet** is a useful helmet which gives you a better view and let you stay longer under water.
 
 # Effects
