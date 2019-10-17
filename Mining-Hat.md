@@ -1,8 +1,12 @@
+![Mining Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/main.png)
+
 The **Mining Hat** is a useful helmet which let you mine faster and let you see in dark areas.
 
 # Effects
 
 When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
+
+![Night Vision](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/effect0.png)
 
 In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect.
 
