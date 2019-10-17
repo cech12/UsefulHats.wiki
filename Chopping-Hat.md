@@ -1,3 +1,5 @@
+![Chopping Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/chopping_hat/main.png)
+
 The **Chopping Hat** is a useful helmet which let you chop faster.
 
 # Effects
