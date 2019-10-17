@@ -6,11 +6,11 @@ The **Aquanaut Helmet** is a useful helmet which gives you a better view and let
 
 ![Conduit Power (1 min)](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect0.png)
 
-When on head you get Conduit Power effect for 1 minute. 
+When on head you get [Conduit Power](https://minecraft.gamepedia.com/Conduit_Power) effect for 1 minute. 
 
 ![GUI Overlay](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect1.png)
 
-But you have a limited view, because a GUI overlay is rendered like with a pumpkin on head. 
+But you have a limited view, because a GUI overlay is rendered like with a [pumpkin on head](https://minecraft.gamepedia.com/File:Pumpkin_Head_Inside.png). 
 
 **Planned:** The helmet has no armor. 
 
