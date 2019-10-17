@@ -26,7 +26,7 @@ For repairing you need [Scute](https://minecraft.gamepedia.com/Scute).
 
 # Durability
 
-**Planned:** The Aquanaut Helmet gets damage when under water. At every tick when under water there is a 1:20 chance to loose one durability point. So in average it looses every second one durability point.
+**Planned:** The Aquanaut Helmet gets damage when under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
 
 **Planned:** The helmet gets no damage when player is attacked. 
 
