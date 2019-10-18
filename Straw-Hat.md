@@ -24,7 +24,7 @@ Collecting [Wheat](https://minecraft.gamepedia.com/Wheat) unlocks the recipe in 
 
 # Repairing
 
-For repairing you need [Wheat](https://minecraft.gamepedia.com/Wheat). 
+The hat can be repaired with [wheat](https://minecraft.gamepedia.com/Wheat) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
