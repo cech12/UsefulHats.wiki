@@ -8,7 +8,7 @@ The **Aquanaut Helmet** is a useful helmet which gives you a better view and let
 
 ![Conduit Power (1 min)](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect0.png)
 
-When on head while out of water or in a bubble column, the player receives the [Conduit Power](https://minecraft.gamepedia.com/Conduit_Power) status effect for 1 minute. This effect starts counting down when the player goes underwater. The duration can be extended with [Respiration](https://minecraft.gamepedia.com/Respiration) enchantment (see enchantmant section).
+When on head while out of water or in a [bubble column](https://minecraft.gamepedia.com/Bubble_Column), the player receives the [Conduit Power](https://minecraft.gamepedia.com/Conduit_Power) status effect for 1 minute. This effect starts counting down when the player goes underwater. The duration can be extended with [Respiration](https://minecraft.gamepedia.com/Respiration) enchantment (see enchantmant section).
 
 ![GUI Overlay](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect1.png)
 
