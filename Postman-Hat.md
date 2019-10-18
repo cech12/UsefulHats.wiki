@@ -4,15 +4,15 @@ The **Postman Hat** is a useful hat which lets you move faster.
 
 # Effects
 
+**Planned:** The hat has no armor. 
+
 ![Speed](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/effect0.png)
 
-When on head you get [Speed](https://minecraft.gamepedia.com/Speed) effect while running. 
+When on head you get [Speed](https://minecraft.gamepedia.com/Speed) effect while running. The level of this effect can be increased by [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantment section). 
 
 ![Hunger](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/effect1.png)
 
 But while running you get also [Hunger](https://minecraft.gamepedia.com/Hunger_(status_effect)) effect. 
-
-**Planned:** The hat has no armor. 
 
 # Crafting
 
@@ -22,15 +22,34 @@ To craft the **Postman Hat** you need four [Lapis Lazuli](https://minecraft.game
 
 Collecting [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) or a [Gold Nugget](https://minecraft.gamepedia.com/Gold_Nugget) unlocks the recipe in vanilla recipe book.
 
+# Durability
+
+**Planned:** The hat has a durability of 600 but it gets no damage when player is attacked.
+
+**Planned:** The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
+
 # Repairing
 
 For repairing you need [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli). 
 
-# Durability
+# Planned: Enchantments
 
-**Planned:** The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
+The following enchantments act like in vanilla and are available for this hat:
 
-**Planned:** The helmet gets no damage when player is attacked. 
+| Name | Max Level |
+| --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I |
+
+All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this hat. 
+
+Additionally to these the following enchantments can add to this item:
+
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Efficiency](https://minecraft.gamepedia.com/Efficiency) | V | It enlarge the level of the [Speed](https://minecraft.gamepedia.com/Speed) effect by 1 each enchantment level. So Efficiency V gives you Speed VI. |
 
 # Known bugs and issues
 
