@@ -28,7 +28,7 @@ Collecting a [Feather](https://minecraft.gamepedia.com/Feather) unlocks the reci
 
 # Repairing
 
-For repairing you need [Feathers](https://minecraft.gamepedia.com/Feather). 
+The helmet can be repaired with [feathers](https://minecraft.gamepedia.com/Feather) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
