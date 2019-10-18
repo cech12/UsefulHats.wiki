@@ -28,7 +28,7 @@ Collecting a [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) or
 
 # Repairing
 
-For repairing you need [Gold Ingots](https://minecraft.gamepedia.com/Gold_Ingot). 
+The hat can be repaired with [gold ingots](https://minecraft.gamepedia.com/Gold_Ingot) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
