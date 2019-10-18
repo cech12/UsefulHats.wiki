@@ -24,7 +24,7 @@ Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) unlocks 
 
 # Repairing
 
-For repairing you need [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide). 
+The hat can be repaired with [rabbit hides](https://minecraft.gamepedia.com/Rabbit_Hide) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
