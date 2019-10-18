@@ -1,16 +1,16 @@
 ![Mining Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/main.png)
 
-The **Mining Hat** is a useful helmet which let you mine faster and let you see in dark areas.
+The **Mining Hat** is a useful hat which lets you mine faster and lets you see in dark areas.
 
 # Effects
 
-When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
+**Planned:** The hat has no armor.
+
+When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
 ![Night Vision](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/effect0.png)
 
-In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect.
-
-**Planned:** The hat has no armor. 
+In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect. 
 
 # Crafting
 
@@ -20,15 +20,34 @@ To craft the **Mining Hat** you need one [Glowstone Dust](https://minecraft.game
 
 Collecting a [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) or a [Gold Ingot](https://minecraft.gamepedia.com/Gold_Ingot) unlocks the recipe in vanilla recipe book.
 
+# Durability
+
+**Planned:** The hat has a durability of 450 but it gets no damage when player is attacked.
+
+**Planned:** The **Mining Hat** gets damage after mining a block with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) and for every tick where [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is active there is a 5% chance to loose one durability point.
+
 # Repairing
 
 For repairing you need [Gold Ingots](https://minecraft.gamepedia.com/Gold_Ingot). 
 
-# Durability
+# Planned: Enchantments
 
-**Planned:** The **Mining Hat** gets damage after mining a block with an pickaxe and for every tick where Night Vision is active there is a 5% chance to loose one durability point.
+The following enchantments act like in vanilla and are available for this hat:
 
-**Planned:** The helmet gets no damage when player is attacked. 
+| Name | Max Level |
+| --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I |
+
+All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this hat. 
+
+Additionally to these the following enchantments can add to this item:
+
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Efficiency](https://minecraft.gamepedia.com/Efficiency) | V | It increases the mining speed by 20% each enchantment level. Efficiency V adds 50% to finally mine 150% faster. |
 
 # Known bugs and issues
 
