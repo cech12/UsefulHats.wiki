@@ -1,12 +1,13 @@
 ![Chopping Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/chopping_hat/main.png)
 
-The **Chopping Hat** is a useful helmet which let you chop faster.
+The **Chopping Hat** is a useful hat which lets you chop faster.
 
 # Effects
 
+**Planned:** The hat has no armor. 
+
 When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [axe enchantments](https://minecraft.gamepedia.com/Axe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
-**Planned:** The hat has no armor. 
 
 # Crafting
 
@@ -20,7 +21,7 @@ Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) unlocks 
 
 **Planned:** The hat has a durability of 300 but it gets no damage when player is attacked.
 
-**Planned:** The **Chopping Hat** gets damage after chopping a block with an axe.
+**Planned:** The **Chopping Hat** gets damage after chopping a block with an [axe](https://minecraft.gamepedia.com/Axe).
 
 # Repairing
 
