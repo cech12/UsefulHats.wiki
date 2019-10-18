@@ -10,7 +10,7 @@ When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) i
 
 ![Night Vision](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/effect0.png)
 
-In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect. 
+In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect.
 
 # Crafting
 
@@ -24,7 +24,7 @@ Collecting a [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) or
 
 **Planned:** The hat has a durability of 450 but it gets no damage when player is attacked.
 
-**Planned:** The **Mining Hat** gets damage after mining a block with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) and for every tick where [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is active there is a 5% chance to loose one durability point.
+**Planned:** The **Mining Hat** gets damage after mining a block with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) and for every tick where [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is active there is a 5% chance to loose one durability point. When [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is activated by a potion the hat don't loose [Night Vision](https://minecraft.gamepedia.com/Night_Vision) durability.
 
 # Repairing
 
