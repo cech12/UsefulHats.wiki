@@ -8,7 +8,6 @@ The **Chopping Hat** is a useful hat which lets you chop faster.
 
 When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [axe enchantments](https://minecraft.gamepedia.com/Axe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
-
 # Crafting
 
 ![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/chopping_hat/crafting.png)
