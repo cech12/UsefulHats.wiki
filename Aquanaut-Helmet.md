@@ -30,7 +30,7 @@ Collecting a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell) unlock
 
 # Repairing
 
-For repairing you need [Scute](https://minecraft.gamepedia.com/Scute). 
+The helmet can be repaired with [scutes](https://minecraft.gamepedia.com/Scute) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
