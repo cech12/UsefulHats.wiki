@@ -24,7 +24,7 @@ Collecting a [String](https://minecraft.gamepedia.com/String) unlocks the recipe
 
 # Repairing
 
-For repairing you need [Strings](https://minecraft.gamepedia.com/String). 
+The hat can be repaired with [strings](https://minecraft.gamepedia.com/String) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
