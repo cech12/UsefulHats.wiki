@@ -32,7 +32,7 @@ Collecting [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) or a [Go
 
 # Repairing
 
-For repairing you need [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli). 
+The hat can be repaired with [lapis lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
 # Planned: Enchantments
 
