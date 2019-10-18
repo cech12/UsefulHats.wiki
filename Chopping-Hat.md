@@ -4,7 +4,7 @@ The **Chopping Hat** is a useful helmet which let you chop faster.
 
 # Effects
 
-When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% faster. It is stackable with [axe enchantments](https://minecraft.gamepedia.com/Axe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
+When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [axe enchantments](https://minecraft.gamepedia.com/Axe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
 **Planned:** The hat has no armor. 
 
@@ -16,15 +16,34 @@ To craft the **Chopping Hat** you need five [Rabbit Hide](https://minecraft.game
 
 Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) unlocks the recipe in vanilla recipe book.
 
+# Durability
+
+**Planned:** The hat has a durability of 300 but it gets no damage when player is attacked.
+
+**Planned:** The **Chopping Hat** gets damage after chopping a block with an axe.
+
 # Repairing
 
 For repairing you need [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide). 
 
-# Durability
+# Planned: Enchantments
 
-**Planned:** The **Chopping Hat** gets damage after chopping a block with an axe.
+The following enchantments act like in vanilla and are available for this hat:
 
-**Planned:** The helmet gets no damage when player is attacked. 
+| Name | Max Level |
+| --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I |
+
+All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this hat. 
+
+Additionally to these the following enchantments can add to this item:
+
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Efficiency](https://minecraft.gamepedia.com/Efficiency) | V | It increases the chooping speed by 20% each enchantment level. Efficiency V adds 50% to finally chop 150% faster. |
 
 # Known bugs and issues
 
