@@ -6,7 +6,7 @@ The **Aquanaut Helmet** is a useful helmet which gives you a better view and let
 
 ![Conduit Power (1 min)](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect0.png)
 
-When on head you get [Conduit Power](https://minecraft.gamepedia.com/Conduit_Power) effect for 1 minute. 
+When on head you get [Conduit Power](https://minecraft.gamepedia.com/Conduit_Power) effect for 1 minute. The duration can be extended with [Respiration](https://minecraft.gamepedia.com/Respiration) enchantment (see enchantmant section).
 
 ![GUI Overlay](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect1.png)
 
@@ -22,15 +22,34 @@ To craft the **Aquanaut Helmet** you need a [Turtle Shell](https://minecraft.gam
 
 Collecting a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell) unlocks the recipe in vanilla recipe book.
 
+# Durability
+
+**Planned:** The helmet has a durability of 600 but it gets no damage when player is attacked. 
+
+**Planned:** The **Aquanaut Helmet** gets only damage when player is under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
+
 # Repairing
 
 For repairing you need [Scute](https://minecraft.gamepedia.com/Scute). 
 
-# Durability
+# Planned: Enchantments
 
-**Planned:** The **Aquanaut Helmet** gets damage when under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
+The following enchantments act like in vanilla and are available for this helmet:
 
-**Planned:** The helmet gets no damage when player is attacked. 
+| Name | Max Level |
+| --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I |
+
+All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this helmet. 
+
+Additionally to these the following enchantments can add to this item:
+
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Respiration](https://minecraft.gamepedia.com/Respiration) | III | It extends the duration of the [Conduit Power](https://minecraft.gamepedia.com/Conduit_Power) effect by one minute each enchantment level. |
 
 # Known bugs and issues
 
