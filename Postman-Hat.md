@@ -14,7 +14,7 @@ When on head you get [Speed](https://minecraft.gamepedia.com/Speed) effect while
 
 But while running you get also [Hunger](https://minecraft.gamepedia.com/Hunger_(status_effect)) effect. 
 
-When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat will not add its effects.
+**Planned:** When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat will not add its effects.
 
 # Crafting
 
