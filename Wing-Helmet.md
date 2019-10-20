@@ -24,7 +24,7 @@ Collecting a [Feather](https://minecraft.gamepedia.com/Feather) unlocks the reci
 
 **Planned:** The helmet has a durability of 600 but it gets no damage when player is attacked.
 
-**Planned:** The **Wing Helmet** gets damage when not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat don't loose durability.
+**Planned:** The **Wing Helmet** gets damage when not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat looses no durability.
 
 # Repairing
 
