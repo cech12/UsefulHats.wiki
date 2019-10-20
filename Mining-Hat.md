@@ -6,7 +6,7 @@ The **Mining Hat** is a useful hat which lets you mine faster and lets you see i
 
 **Planned:** The hat has no armor.
 
-When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
+When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantment section). It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
 ![Night Vision](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/effect0.png)
 
