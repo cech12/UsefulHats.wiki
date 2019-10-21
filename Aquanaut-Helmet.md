@@ -36,16 +36,19 @@ The helmet can be repaired with [scutes](https://minecraft.gamepedia.com/Scute) 
 
 The following enchantments act like in vanilla and are available for this helmet:
 
-| Name | Max Level |
-| --- | --- |
-| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |
-| [Mending](https://minecraft.gamepedia.com/Mending) | I |
-| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I |
-| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I |
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |  |
+| [Respiration](https://minecraft.gamepedia.com/Unbreaking) | III |  |
+| [Aqua Affinity](https://minecraft.gamepedia.com/Unbreaking) | I |  |
+| [Thorns](https://minecraft.gamepedia.com/Thorns) | III | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
 
 All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this helmet. 
 
-Additionally to these the following enchantments can add to this item:
+Additionally to these the following enchantment has an additional effect on this item:
 
 | Name | Max Level | Description |
 | --- | --- | --- |
