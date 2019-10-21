@@ -22,9 +22,9 @@ Collecting a [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) or
 
 # Durability
 
-**Planned:** The hat has a durability of 450 but it gets no damage when player is attacked.
+The hat has a durability of 450 but it gets no damage when player is attacked.
 
-**Planned:** The **Mining Hat** gets damage after mining a block with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) and for every tick where [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is active there is a 5% chance to loose one durability point. When [Night Vision](https://minecraft.gamepedia.com/Night_Vision) was activated by a potion the hat don't loose [Night Vision](https://minecraft.gamepedia.com/Night_Vision) durability.
+The **Mining Hat** gets damage after mining a block with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) and for every tick where [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is active there is a 5% chance to loose one durability point. When [Night Vision](https://minecraft.gamepedia.com/Night_Vision) was activated by a potion the hat don't loose [Night Vision](https://minecraft.gamepedia.com/Night_Vision) durability.
 
 # Repairing
 
