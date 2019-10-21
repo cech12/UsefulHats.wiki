@@ -18,9 +18,9 @@ Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) unlocks 
 
 # Durability
 
-**Planned:** The hat has a durability of 300 but it gets no damage when player is attacked.
+The hat has a durability of 300 but it gets no damage when player is attacked.
 
-**Planned:** The **Chopping Hat** gets damage after chopping a block with an [axe](https://minecraft.gamepedia.com/Axe).
+The **Chopping Hat** gets damage after chopping a block with an [axe](https://minecraft.gamepedia.com/Axe).
 
 # Repairing
 
