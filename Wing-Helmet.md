@@ -4,7 +4,7 @@ The **Wing Helmet** is a useful helmet which lets you fall slower.
 
 # Effects
 
-**Planned:** The helmet has no armor. 
+The helmet has no armor. 
 
 ![Slow Falling](https://github.com/cech12/UsefulHats/blob/master/material/wiki/wing_helmet/effect0.png)
 
@@ -22,15 +22,15 @@ Collecting a [Feather](https://minecraft.gamepedia.com/Feather) unlocks the reci
 
 # Durability
 
-**Planned:** The helmet has a durability of 600 but it gets no damage when player is attacked.
+The helmet has a durability of 600 but it gets no damage when player is attacked.
 
-**Planned:** The **Wing Helmet** gets damage when the player is not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat looses no durability.
+The **Wing Helmet** gets damage when the player is not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat looses no durability.
 
 # Repairing
 
 The helmet can be repaired with [feathers](https://minecraft.gamepedia.com/Feather) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this helmet:
 
