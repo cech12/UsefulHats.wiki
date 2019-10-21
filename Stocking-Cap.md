@@ -4,7 +4,7 @@ The **Stocking Cap** is a hat which looks great.
 
 # Effects
 
-**Planned:** The hat has no armor. 
+The hat has no armor. 
 
 When on head it has no effect.
 
@@ -18,15 +18,15 @@ Collecting a [String](https://minecraft.gamepedia.com/String) unlocks the recipe
 
 # Durability
 
-**Planned:** The hat has a durability of 600 but it gets no damage when player is attacked.
+The hat has a durability of 600 but it gets no damage when player is attacked.
 
-**Planned:** The **Stocking Cap** gets randomly damage. When on head at every tick is a 0,1% chance to loose one durability point. So in average it looses every 50 seconds one durability point.
+The **Stocking Cap** gets randomly damage. When on head at every tick is a 0,1% chance to loose one durability point. So in average it looses every 50 seconds one durability point.
 
 # Repairing
 
 The hat can be repaired with [strings](https://minecraft.gamepedia.com/String) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this hat:
 
