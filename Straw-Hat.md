@@ -4,7 +4,7 @@ The **Straw Hat** is a useful hat which lets you dig faster.
 
 # Effects
 
-**Planned:** The hat has no armor. 
+The hat has no armor. 
 
 When on head digging with an [shovel](https://minecraft.gamepedia.com/Shovel) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [shovel enchantments](https://minecraft.gamepedia.com/Shovel#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
@@ -18,15 +18,15 @@ Collecting [Wheat](https://minecraft.gamepedia.com/Wheat) unlocks the recipe in 
 
 # Durability
 
-**Planned:** The hat has a durability of 300 but it gets no damage when player is attacked.
+The hat has a durability of 300 but it gets no damage when player is attacked.
 
-**Planned:** The **Straw Hat** gets damage after digging a block with a [shovel](https://minecraft.gamepedia.com/Shovel).
+The **Straw Hat** gets damage after digging a block with a [shovel](https://minecraft.gamepedia.com/Shovel).
 
 # Repairing
 
 The hat can be repaired with [wheat](https://minecraft.gamepedia.com/Wheat) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this hat:
 
