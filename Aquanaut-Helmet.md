@@ -48,7 +48,7 @@ The following enchantments act like in vanilla and are available for this helmet
 
 All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this helmet. 
 
-Additionally to these the following enchantment has an additional effect on this item:
+The following enchantment has an additional effect on this item:
 
 | Name | Max Level | Description |
 | --- | --- | --- |
