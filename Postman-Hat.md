@@ -4,7 +4,7 @@ The **Postman Hat** is a useful hat which lets you move faster.
 
 # Effects
 
-**Planned:** The hat has no armor. 
+The hat has no armor. 
 
 ![Speed](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/effect0.png)
 
@@ -14,7 +14,7 @@ When on head you get [Speed](https://minecraft.gamepedia.com/Speed) effect while
 
 But while running you get also [Hunger](https://minecraft.gamepedia.com/Hunger_(status_effect)) effect. 
 
-**Planned:** When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat will not add its effects.
+When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat will not add its effects.
 
 # Crafting
 
@@ -26,15 +26,15 @@ Collecting [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) or a [Go
 
 # Durability
 
-**Planned:** The hat has a durability of 600 but it gets no damage when player is attacked.
+The hat has a durability of 600 but it gets no damage when player is attacked.
 
-**Planned:** The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat looses no durability.
+The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat looses no durability.
 
 # Repairing
 
 The hat can be repaired with [lapis lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this hat:
 
