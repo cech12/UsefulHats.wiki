@@ -4,7 +4,7 @@ The **Aquanaut Helmet** is a useful helmet which gives you a better view and let
 
 # Effects
 
-**Planned:** The helmet has no armor. 
+The helmet has no armor. 
 
 ![Conduit Power (1 min)](https://github.com/cech12/UsefulHats/blob/master/material/wiki/aquanaut_helmet/effect0.png)
 
@@ -24,15 +24,15 @@ Collecting a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell) unlock
 
 # Durability
 
-**Planned:** The helmet has a durability of 600 but it gets no damage when player is attacked. 
+The helmet has a durability of 600 but it gets no damage when player is attacked. 
 
-**Planned:** The **Aquanaut Helmet** gets only damage when player is under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
+The **Aquanaut Helmet** gets only damage when player is under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
 
 # Repairing
 
 The helmet can be repaired with [scutes](https://minecraft.gamepedia.com/Scute) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this helmet:
 
