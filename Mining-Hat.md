@@ -4,7 +4,7 @@ The **Mining Hat** is a useful hat which lets you mine faster and lets you see i
 
 # Effects
 
-**Planned:** The hat has no armor.
+The hat has no armor.
 
 When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantment section). It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
@@ -30,7 +30,7 @@ Collecting a [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) or
 
 The hat can be repaired with [gold ingots](https://minecraft.gamepedia.com/Gold_Ingot) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this hat:
 
