@@ -4,7 +4,7 @@ The **Chopping Hat** is a useful hat which lets you chop faster.
 
 # Effects
 
-**Planned:** The hat has no armor. 
+The hat has no armor. 
 
 When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [axe enchantments](https://minecraft.gamepedia.com/Axe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
@@ -26,7 +26,7 @@ Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) unlocks 
 
 The hat can be repaired with [rabbit hides](https://minecraft.gamepedia.com/Rabbit_Hide) using an [anvil](https://minecraft.gamepedia.com/Anvil).
 
-# Planned: Enchantments
+# Enchantments
 
 The following enchantments act like in vanilla and are available for this hat:
 
