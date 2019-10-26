@@ -1,7 +1,11 @@
 This is a **Minecraft Forge mod** which adds some useful hats to the game. 
 
+![All Hats](https://github.com/cech12/UsefulHats/blob/master/material/wiki/all_hats.png)
+
 * [Aquanaut Helmet](Aquanaut-Helmet): Conduit Power effect for 1 minute
 * [Chopping Hat](Chopping-Hat): chopping is faster
+* [Halo](Halo): no monster attacks you
+* [Lucky Hat](Lucky-Hat): Luck Effect while fishing and fighting
 * [Mining Hat](Mining-Hat): mining is faster
 * [Postman Hat](Postman-Hat): Speed effect while running
 * [Straw Hat](Straw-Hat): digging is faster
@@ -9,3 +13,4 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Wing Helmet](Wing-Helmet): Slow Falling effect while falling
 
 All included hats are dyable.
+
