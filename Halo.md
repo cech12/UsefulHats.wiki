@@ -1,0 +1,47 @@
+![Halo](https://github.com/cech12/UsefulHats/blob/master/material/wiki/halo/main.png)
+
+The **Halo** is a useful hat which keeps monsters away.
+
+# Effects
+
+The hat has no armor.
+
+When on head no monster except bosses attacks you. But beware of the [Nether](https://minecraft.gamepedia.com/The_Nether), because the **Halo** has no effect there, quite the opposite: All [Zombie Pigmen](https://minecraft.gamepedia.com/Zombie_Pigman) will attack you.
+
+# Crafting
+
+![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/halo/crafting.png)
+
+To craft the **Halo** you need four [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) and one [Nether Star](https://minecraft.gamepedia.com/Nether_Star).
+
+Collecting a [Nether Star](https://minecraft.gamepedia.com/Glowstone_Dust) unlocks the recipe in vanilla recipe book.
+
+# Durability
+
+The hat has a durability of 600 but it gets no damage when player is attacked.
+
+The **Halo** gets damage when equiped. At every tick there is a 5% chance to loose one durability point. In the [Nether](https://minecraft.gamepedia.com/The_Nether) it looses no durability.
+
+# Repairing
+
+The hat can be repaired with [glowstone dust](https://minecraft.gamepedia.com/Glowstone_Dust) using an [anvil](https://minecraft.gamepedia.com/Anvil).
+
+# Enchantments
+
+The following enchantments act like in vanilla and are available for this hat:
+
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |  |
+| [Respiration](https://minecraft.gamepedia.com/Unbreaking) | III |  |
+| [Aqua Affinity](https://minecraft.gamepedia.com/Unbreaking) | I |  |
+| [Thorns](https://minecraft.gamepedia.com/Thorns) | III | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+
+All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this hat. 
+
+# Known bugs and issues
+
+- nothing
