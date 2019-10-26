@@ -10,7 +10,9 @@ The helmet has no armor.
 
 When on head you get [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) effect while not on the ground. 
 
-Sometimes the **Wing Helmet** is afraid of monsters and flies away.
+![Slow Falling](https://github.com/cech12/UsefulHats/blob/master/material/wiki/wing_helmet/effect1.png)
+
+Sometimes the **Wing Helmet** is afraid of monsters and flies away. After every hit by a living [entity](https://minecraft.gamepedia.com/Entity) for every of the following 40 ticks (2 seconds) there is a chance of 0.5% to get [Levitation](https://minecraft.gamepedia.com/Levitation) III effect for 10 seconds. So in average there is a 20% chance to lift after every hit by a living [entity].
 
 # Crafting
 
