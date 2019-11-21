@@ -9,7 +9,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Mining Hat](Mining-Hat): mining is faster
 * [Postman Hat](Postman-Hat): Speed effect while running
 * [Straw Hat](Straw-Hat): digging is faster
-* [Stocking Hat](Stocking-Hat)
+* [Stocking Cap](Stocking-Cap)
 * [Wing Helmet](Wing-Helmet): Slow Falling effect while falling
 
 All included hats are dyable.
