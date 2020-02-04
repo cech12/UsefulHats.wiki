@@ -24,6 +24,8 @@ The hat has a durability of 300 but it gets no damage when player is attacked.
 
 The **Chopping Hat** gets damage after chopping a block with an [axe](https://minecraft.gamepedia.com/Axe).
 
+Since version 1.5.0 the damaging can be enabled/disabled with the **choppingHatDamageEnabled** config.
+
 # Repairing
 
 The hat can be repaired with [rabbit hides](https://minecraft.gamepedia.com/Rabbit_Hide) using an [anvil](https://minecraft.gamepedia.com/Anvil).
