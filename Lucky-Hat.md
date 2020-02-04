@@ -12,9 +12,9 @@ When on head while holding an [axe](https://minecraft.gamepedia.com/Axe), [sword
 
 ![Bad Luck](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/effect1.png)
 
-After [catching a fish](https://minecraft.gamepedia.com/Fishing#Catching_fish) or killing an [entity](https://minecraft.gamepedia.com/Entity) you get instead a [Bad Luck](https://minecraft.gamepedia.com/Luck) effect for 10 seconds.
+After [catching a fish](https://minecraft.gamepedia.com/Fishing#Catching_fish) or killing an [entity](https://minecraft.gamepedia.com/Entity) you get instead a [Bad Luck](https://minecraft.gamepedia.com/Luck) effect for 10 seconds. Since version 1.5.0 the effect can be enabled/disabled with the **luckyHatUnluckEnabled** config.
 
-When [Luck](https://minecraft.gamepedia.com/Luck) or [Bad Luck](https://minecraft.gamepedia.com/Bad_Luck) was activated by another source the hat will not add its effects.
+When [Luck](https://minecraft.gamepedia.com/Luck) or [Bad Luck](https://minecraft.gamepedia.com/Bad_Luck) was activated by another source the hat will not add its effects. 
 
 # Crafting
 
