@@ -1,4 +1,4 @@
-![Lucky Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/lucky_hat/main.png)
+![Lucky Hat](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/main.png)
 
 The **Lucky Hat** is a useful hat which lets you have luck.
 
@@ -6,11 +6,11 @@ The **Lucky Hat** is a useful hat which lets you have luck.
 
 The hat has no armor.
 
-![Luck](https://github.com/cech12/UsefulHats/blob/master/material/wiki/lucky_hat/effect0.png)
+![Luck](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/effect0.png)
 
 When on head while holding an [axe](https://minecraft.gamepedia.com/Axe), [sword](https://minecraft.gamepedia.com/Pickaxe) or [fishing rod](https://minecraft.gamepedia.com/Fishing_Rod) you get [Luck](https://minecraft.gamepedia.com/Luck) effect. It can be increased with [Luck of the Sea](https://minecraft.gamepedia.com/Luck_of_the_Sea) and [Looting](https://minecraft.gamepedia.com/Looting) enchantment (see enchantment section).
 
-![Bad Luck](https://github.com/cech12/UsefulHats/blob/master/material/wiki/lucky_hat/effect1.png)
+![Bad Luck](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/effect1.png)
 
 After [catching a fish](https://minecraft.gamepedia.com/Fishing#Catching_fish) or killing an [entity](https://minecraft.gamepedia.com/Entity) you get instead a [Bad Luck](https://minecraft.gamepedia.com/Luck) effect for 10 seconds.
 
@@ -18,7 +18,7 @@ When [Luck](https://minecraft.gamepedia.com/Luck) or [Bad Luck](https://minecraf
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/lucky_hat/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/crafting.png)
 
 To craft the **Lucky Hat** you need one [Rabbit's Foot](https://minecraft.gamepedia.com/Rabbit%27s_Foot) and four [Lime Wool](https://minecraft.gamepedia.com/Lime_Wool). (only lime colored wool work!)
 
