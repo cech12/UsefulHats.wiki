@@ -16,6 +16,8 @@ To craft the **Chopping Hat** you need five [Rabbit Hide](https://minecraft.game
 
 Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) unlocks the recipe in vanilla recipe book.
 
+Since version 1.5.0 the crafting recipe can be enabled/disabled with the **choppingHatEnabled** config.
+
 # Durability
 
 The hat has a durability of 300 but it gets no damage when player is attacked.
