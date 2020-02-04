@@ -1,4 +1,4 @@
-![Mining Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/main.png)
+![Mining Hat](https://github.com/cech12/UsefulHats/blob/material/material/wiki/mining_hat/main.png)
 
 The **Mining Hat** is a useful hat which lets you mine faster and lets you see in dark areas.
 
@@ -8,13 +8,13 @@ The hat has no armor.
 
 When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantment section). It is stackable with [pickaxe entchantments](https://minecraft.gamepedia.com/Pickaxe#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
-![Night Vision](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/effect0.png)
+![Night Vision](https://github.com/cech12/UsefulHats/blob/material/material/wiki/mining_hat/effect0.png)
 
 In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect.
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/mining_hat/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/mining_hat/crafting.png)
 
 To craft the **Mining Hat** you need one [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) and four [Gold Ingots](https://minecraft.gamepedia.com/Gold_Ingot).
 
