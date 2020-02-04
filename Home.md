@@ -1,6 +1,6 @@
 This is a **Minecraft Forge mod** which adds some useful hats to the game. 
 
-![All Hats](https://github.com/cech12/UsefulHats/blob/master/material/wiki/all_hats.png)
+![All Hats](https://github.com/cech12/UsefulHats/blob/material/material/wiki/all_hats.png)
 
 * [Aquanaut Helmet](Aquanaut-Helmet): Conduit Power effect for 1 minute
 * [Chopping Hat](Chopping-Hat): chopping is faster
