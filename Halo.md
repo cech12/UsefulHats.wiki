@@ -22,7 +22,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **haloE
 
 The hat has a durability of 600 but it gets no damage when player is attacked.
 
-The **Halo** gets damage when equiped and a monster is inside a radius of 16 blocks around the player. At every tick there is a 5% chance to loose one durability point. So in average it looses every second one durability point. In the [Nether](https://minecraft.gamepedia.com/The_Nether) it looses no durability.
+The **Halo** gets damage when equiped and a monster is inside a radius of 16 blocks (configurable with **haloDetectingRange**) around the player. At every tick there is a 5% chance to loose one durability point. So in average it looses every second one durability point. In the [Nether](https://minecraft.gamepedia.com/The_Nether) it looses no durability.
 
 Since version 1.5.0 damaging can be enabled/disabled with the **haloDamageEnabled** config.
 
