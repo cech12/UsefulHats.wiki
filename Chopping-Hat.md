@@ -1,4 +1,4 @@
-![Chopping Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/chopping_hat/main.png)
+![Chopping Hat](https://github.com/cech12/UsefulHats/blob/material/material/wiki/chopping_hat/main.png)
 
 The **Chopping Hat** is a useful hat which lets you chop faster.
 
@@ -10,7 +10,7 @@ When on head chopping with an [axe](https://minecraft.gamepedia.com/Axe) is 20% 
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/chopping_hat/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/chopping_hat/crafting.png)
 
 To craft the **Chopping Hat** you need five [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide). 
 
