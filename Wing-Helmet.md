@@ -1,4 +1,4 @@
-![Wing Helmet](https://github.com/cech12/UsefulHats/blob/master/material/wiki/wing_helmet/main.png)
+![Wing Helmet](https://github.com/cech12/UsefulHats/blob/material/material/wiki/wing_helmet/main.png)
 
 The **Wing Helmet** is a useful helmet which lets you fall slower.
 
@@ -6,7 +6,7 @@ The **Wing Helmet** is a useful helmet which lets you fall slower.
 
 The helmet has no armor. 
 
-![Slow Falling](https://github.com/cech12/UsefulHats/blob/master/material/wiki/wing_helmet/effect0.png)
+![Slow Falling](https://github.com/cech12/UsefulHats/blob/material/material/wiki/wing_helmet/effect0.png)
 
 When on head you get [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) effect while not on the ground. 
 
@@ -16,7 +16,7 @@ Sometimes the **Wing Helmet** is afraid of monsters and flies away. After every 
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/wing_helmet/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/wing_helmet/crafting.png)
 
 To craft the **Wing Helmet** you need two [Feathers](https://minecraft.gamepedia.com/Feather) and three [Iron Ingots](https://minecraft.gamepedia.com/Iron_Ingot). 
 
