@@ -1,4 +1,4 @@
-![Straw Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/straw_hat/main.png)
+![Straw Hat](https://github.com/cech12/UsefulHats/blob/material/material/wiki/straw_hat/main.png)
 
 The **Straw Hat** is a useful hat which lets you dig faster.
 
@@ -10,7 +10,7 @@ When on head digging with an [shovel](https://minecraft.gamepedia.com/Shovel) is
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/straw_hat/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/straw_hat/crafting.png)
 
 To craft the **Straw Hat** you need five [Wheat](https://minecraft.gamepedia.com/Wheat). 
 
