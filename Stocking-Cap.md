@@ -16,11 +16,15 @@ To craft the **Stocking Cap** you need five [Strings](https://minecraft.gamepedi
 
 Collecting a [String](https://minecraft.gamepedia.com/String) unlocks the recipe in vanilla recipe book.
 
+Since version 1.5.0 the crafting recipe can be enabled/disabled with the **stockingCapEnabled** config.
+
 # Durability
 
 The hat has a durability of 600 but it gets no damage when player is attacked.
 
 The **Stocking Cap** gets randomly damage. When on head at every tick is a 0,1% chance to loose one durability point. So in average it looses every 50 seconds one durability point.
+
+Since version 1.5.0 damaging can be enabled/disabled with the **stockingCapDamageEnabled** config.
 
 # Repairing
 
