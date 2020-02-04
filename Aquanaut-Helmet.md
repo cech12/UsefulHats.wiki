@@ -22,6 +22,8 @@ To craft the **Aquanaut Helmet** you need a [Turtle Shell](https://minecraft.gam
 
 Collecting a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell) unlocks the recipe in vanilla recipe book.
 
+Since version 1.5.0 the crafting recipe can be enabled/disabled with the _aquanautHelmetEnabled_ config.
+
 # Durability
 
 The helmet has a durability of 600 but it gets no damage when player is attacked. 
