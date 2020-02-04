@@ -22,11 +22,15 @@ To craft the **Wing Helmet** you need two [Feathers](https://minecraft.gamepedia
 
 Collecting a [Feather](https://minecraft.gamepedia.com/Feather) unlocks the recipe in vanilla recipe book.
 
+Since version 1.5.0 the crafting recipe can be enabled/disabled with the **wingHelmetEnabled** config.
+
 # Durability
 
 The helmet has a durability of 600 but it gets no damage when player is attacked.
 
 The **Wing Helmet** gets damage when the player is not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat looses no durability.
+
+Since version 1.5.0 damaging can be enabled/disabled with the **wingHelmetDamageEnabled** config.
 
 # Repairing
 
