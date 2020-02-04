@@ -16,11 +16,15 @@ To craft the **Straw Hat** you need five [Wheat](https://minecraft.gamepedia.com
 
 Collecting [Wheat](https://minecraft.gamepedia.com/Wheat) unlocks the recipe in vanilla recipe book.
 
+Since version 1.5.0 the crafting recipe can be enabled/disabled with the **strawHatEnabled** config.
+
 # Durability
 
 The hat has a durability of 300 but it gets no damage when player is attacked.
 
 The **Straw Hat** gets damage after digging a block with a [shovel](https://minecraft.gamepedia.com/Shovel).
+
+Since version 1.5.0 damaging can be enabled/disabled with the **strawHatDamageEnabled** config.
 
 # Repairing
 
