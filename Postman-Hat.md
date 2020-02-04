@@ -12,7 +12,7 @@ When on head you get [Speed](https://minecraft.gamepedia.com/Speed) effect while
 
 ![Hunger](https://github.com/cech12/UsefulHats/blob/material/material/wiki/postman_hat/effect1.png)
 
-But while running you get also [Hunger](https://minecraft.gamepedia.com/Hunger_(status_effect)) effect. 
+But while running you get also [Hunger](https://minecraft.gamepedia.com/Hunger_(status_effect)) effect. Since version 1.5.0 the effect can be enabled/disabled with the **postmanHatHungerEnabled** config.
 
 When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat will not add its effects.
 
