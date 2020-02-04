@@ -30,6 +30,8 @@ The helmet has a durability of 600 but it gets no damage when player is attacked
 
 The **Aquanaut Helmet** gets only damage when player is under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
 
+Since version 1.5.0 the damaging can be enabled/disabled with the **aquanautHelmetDamageEnabled** config.
+
 # Repairing
 
 The helmet can be repaired with [scutes](https://minecraft.gamepedia.com/Scute) using an [anvil](https://minecraft.gamepedia.com/Anvil).
