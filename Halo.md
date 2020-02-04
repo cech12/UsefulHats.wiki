@@ -1,4 +1,4 @@
-![Halo](https://github.com/cech12/UsefulHats/blob/master/material/wiki/halo/main.png)
+![Halo](https://github.com/cech12/UsefulHats/blob/material/material/wiki/halo/main.png)
 
 The **Halo** is a useful hat which keeps monsters away.
 
@@ -10,7 +10,7 @@ When on head no monster except bosses attacks you. But beware of the [Nether](ht
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/halo/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/halo/crafting.png)
 
 To craft the **Halo** you need four [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) and one [Nether Star](https://minecraft.gamepedia.com/Nether_Star).
 
