@@ -10,7 +10,7 @@ When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) i
 
 ![Night Vision](https://github.com/cech12/UsefulHats/blob/material/material/wiki/mining_hat/effect0.png)
 
-In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect.
+In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect. Since version 1.5.0 the effect can be enabled/disabled with the **miningHatNightVisionEnabled** config.
 
 # Crafting
 
