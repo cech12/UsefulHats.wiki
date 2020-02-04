@@ -1,4 +1,4 @@
-![Stocking Cap](https://github.com/cech12/UsefulHats/blob/master/material/wiki/stocking_cap/main.png)
+![Stocking Cap](https://github.com/cech12/UsefulHats/blob/material/material/wiki/stocking_cap/main.png)
 
 The **Stocking Cap** is a hat which looks great.
 
@@ -10,7 +10,7 @@ When on head it has no effect.
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/stocking_cap/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/stocking_cap/crafting.png)
 
 To craft the **Stocking Cap** you need five [Strings](https://minecraft.gamepedia.com/String). 
 
