@@ -1,4 +1,4 @@
-![Postman Hat](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/main.png)
+![Postman Hat](https://github.com/cech12/UsefulHats/blob/material/material/wiki/postman_hat/main.png)
 
 The **Postman Hat** is a useful hat which lets you move faster.
 
@@ -6,11 +6,11 @@ The **Postman Hat** is a useful hat which lets you move faster.
 
 The hat has no armor. 
 
-![Speed](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/effect0.png)
+![Speed](https://github.com/cech12/UsefulHats/blob/material/material/wiki/postman_hat/effect0.png)
 
 When on head you get [Speed](https://minecraft.gamepedia.com/Speed) effect while running. The level of this effect can be increased by [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantment section). 
 
-![Hunger](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/effect1.png)
+![Hunger](https://github.com/cech12/UsefulHats/blob/material/material/wiki/postman_hat/effect1.png)
 
 But while running you get also [Hunger](https://minecraft.gamepedia.com/Hunger_(status_effect)) effect. 
 
@@ -18,7 +18,7 @@ When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an o
 
 # Crafting
 
-![Crafting](https://github.com/cech12/UsefulHats/blob/master/material/wiki/postman_hat/crafting.png)
+![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/postman_hat/crafting.png)
 
 To craft the **Postman Hat** you need four [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) and a [Gold Nugget](https://minecraft.gamepedia.com/Gold_Nugget). 
 
