@@ -6,7 +6,7 @@ The **Straw Hat** is a useful hat which lets you dig faster.
 
 The hat has no armor. 
 
-When on head digging with an [shovel](https://minecraft.gamepedia.com/Shovel) is 20% faster. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [shovel enchantments](https://minecraft.gamepedia.com/Shovel#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
+When on head digging with an [shovel](https://minecraft.gamepedia.com/Shovel) is 20% faster (configurable). It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [shovel enchantments](https://minecraft.gamepedia.com/Shovel#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
 # Crafting
 
@@ -50,7 +50,7 @@ Additionally to these the following enchantments can add to this item:
 
 | Name | Max Level | Description |
 | --- | --- | --- |
-| [Efficiency](https://minecraft.gamepedia.com/Efficiency) | V | It increases the digging speed by 20% each enchantment level. Efficiency V adds 50% to finally dig 150% faster. |
+| [Efficiency](https://minecraft.gamepedia.com/Efficiency) | V | It increases the digging speed by 20% each enchantment level. Efficiency V adds 50% to finally dig 150% faster. (configurable) |
 
 # Known bugs and issues
 
