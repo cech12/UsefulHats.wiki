@@ -6,7 +6,9 @@ The **Halo** is a useful hat which keeps monsters away.
 
 The hat has no armor.
 
-When on head no monster except bosses attacks you. But beware of the [Nether](https://minecraft.gamepedia.com/The_Nether), because the **Halo** has no effect there, quite the opposite: All [Zombie Pigmen](https://minecraft.gamepedia.com/Zombie_Pigman) will attack you.
+When on head no monster except bosses attacks you. But beware of the [Nether](https://minecraft.gamepedia.com/The_Nether), because the **Halo** has no effect there, quite the opposite: 
+[*] before MC 1.16: All [Zombie Pigmen](https://minecraft.gamepedia.com/Zombie_Pigman) will attack you.
+[*] since MC 1.16: All [Zombified Piglins](https://minecraft.gamepedia.com/Zombified_Piglin) will attack you.
 
 # Crafting
 
