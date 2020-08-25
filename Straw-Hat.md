@@ -6,7 +6,7 @@ The **Straw Hat** is a useful hat which lets you dig faster.
 
 The hat has no armor. 
 
-When on head digging with an [shovel](https://minecraft.gamepedia.com/Shovel) is 20% faster (configurable). It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [shovel enchantments](https://minecraft.gamepedia.com/Shovel#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
+When on head mining with a [hoe](https://minecraft.gamepedia.com/Hoe) (since MC 1.16) or digging with an [shovel](https://minecraft.gamepedia.com/Shovel) is 20% faster (configurable). It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantmant section). It is stackable with [enchantments](https://minecraft.gamepedia.com/Shovel#Enchantments) and [effects of potions](https://minecraft.gamepedia.com/Potion#Effect_potions).
 
 # Crafting
 
@@ -22,7 +22,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **straw
 
 The hat has a durability of 300 but it gets no damage when player is attacked.
 
-The **Straw Hat** gets damage after digging a block with a [shovel](https://minecraft.gamepedia.com/Shovel).
+The **Straw Hat** gets damage after mining a block with a [hoe](https://minecraft.gamepedia.com/Hoe) (since MC 1.16) or digging a block with a [shovel](https://minecraft.gamepedia.com/Shovel).
 
 Since version 1.5.0 damaging can be enabled/disabled with the **strawHatDamageEnabled** config.
 
