@@ -8,7 +8,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Lucky Hat](Lucky-Hat): Luck Effect while fishing and fighting
 * [Mining Hat](Mining-Hat): mining is faster
 * [Postman Hat](Postman-Hat): Speed effect while running
-* [Straw Hat](Straw-Hat): digging is faster
+* [Straw Hat](Straw-Hat): Digging with a shovel (or mining with a hoe since 1.16) is faster
 * [Stocking Cap](Stocking-Cap): stylish :D
 * [Wing Helmet](Wing-Helmet): Slow Falling effect while falling
 
