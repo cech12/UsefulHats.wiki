@@ -12,7 +12,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Stocking Cap](Stocking-Cap): stylish :D
 * [Wing Helmet](Wing-Helmet): Slow Falling effect while falling
 
-All included hats can be dyed.
+All included hats can be dyed and configured.
 
 All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios). This can be deactivated with the config value **curiosEnabled**.
 
