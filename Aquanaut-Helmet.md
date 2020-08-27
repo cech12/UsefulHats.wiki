@@ -26,7 +26,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **aquan
 
 # Durability
 
-The helmet has a durability of 600 but it gets no damage when player is attacked. 
+The helmet has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked. 
 
 The **Aquanaut Helmet** gets only damage when player is under water. At every tick when under water there is a 5% chance to loose one durability point. So in average it looses every second one durability point.
 
