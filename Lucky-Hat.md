@@ -28,7 +28,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **lucky
 
 # Durability
 
-The hat has a durability of 300 but it gets no damage when player is attacked.
+The hat has a durability of 300 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
 The **Lucky Hat** gets damage after [catching a fish](https://minecraft.gamepedia.com/Fishing#Catching_fish) or killing an [entity](https://minecraft.gamepedia.com/Entity) while holding an [axe](https://minecraft.gamepedia.com/Axe), [sword](https://minecraft.gamepedia.com/Pickaxe) or [fishing rod](https://minecraft.gamepedia.com/Fishing_Rod). When [Luck](https://minecraft.gamepedia.com/Luck) or [Bad Luck](https://minecraft.gamepedia.com/Bad_Luck) was activated by another source the hat looses no durability.
 
