@@ -28,7 +28,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **postm
 
 # Durability
 
-The hat has a durability of 600 but it gets no damage when player is attacked.
+The hat has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
 The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat looses no durability.
 
