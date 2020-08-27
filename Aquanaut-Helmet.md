@@ -60,4 +60,4 @@ The following enchantment has an additional effect on this item:
 
 # Known bugs and issues
 
-- The helmet looses also durability under water when the Conduit Power effect is caused by other sources
+- The overlay is not rendered when it is equipped in Curios head slot.
