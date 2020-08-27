@@ -20,7 +20,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **straw
 
 # Durability
 
-The hat has a durability of 300 but it gets no damage when player is attacked.
+The hat has a durability of 300 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
 The **Straw Hat** gets damage after mining a block with a [hoe](https://minecraft.gamepedia.com/Hoe) (since MC 1.16) or digging a block with a [shovel](https://minecraft.gamepedia.com/Shovel).
 
