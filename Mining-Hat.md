@@ -24,7 +24,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **minin
 
 # Durability
 
-The hat has a durability of 450 but it gets no damage when player is attacked.
+The hat has a durability of 450 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
 The **Mining Hat** gets damage after mining a block with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) and for every tick where [Night Vision](https://minecraft.gamepedia.com/Night_Vision) is active there is a 5% chance to loose one durability point. When [Night Vision](https://minecraft.gamepedia.com/Night_Vision) was activated by a potion the hat don't loose [Night Vision](https://minecraft.gamepedia.com/Night_Vision) durability.
 
