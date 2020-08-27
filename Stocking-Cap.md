@@ -20,7 +20,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **stock
 
 # Durability
 
-The hat has a durability of 600 but it gets no damage when player is attacked.
+The hat has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
 The **Stocking Cap** gets randomly damage. When on head at every tick is a 0,1% chance to loose one durability point. So in average it looses every 50 seconds one durability point.
 
