@@ -20,7 +20,7 @@ Since version 1.5.0 the crafting recipe can be enabled/disabled with the **chopp
 
 # Durability
 
-The hat has a durability of 300 but it gets no damage when player is attacked.
+The hat has a durability of 300 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
 The **Chopping Hat** gets damage after chopping a block with an [axe](https://minecraft.gamepedia.com/Axe).
 
