@@ -22,7 +22,7 @@ The crafting recipe can be enabled/disabled with the **mushroomHatEnabled** conf
 
 The hat has a durability of 80 (configurable) but it gets no damage when player is attacked.
 
-The **Mushroom Hat** gets damage each time a bite is takes of this hat.
+The **Mushroom Hat** gets damage each time a bite of this hat is taken.
 
 Damaging can be enabled/disabled with the **mushroomHatDamageEnabled** config.
 
