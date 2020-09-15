@@ -12,6 +12,8 @@ When on head mining with an [pickaxe](https://minecraft.gamepedia.com/Pickaxe) i
 
 In dark areas where light level is 7 or less (like [monster spawn](https://minecraft.gamepedia.com/Spawn#Monsters)) you get [Night Vision](https://minecraft.gamepedia.com/Night_Vision) effect. Since version 1.5.0 the effect can be enabled/disabled with the **miningHatNightVisionEnabled** config.
 
+Since version 1.8.3 (Minecraft 1.16+) wearing a Mining Hat makes Piglins neutral. This can be enabled/disabled with the **miningHatMakePiglinsNeutralEnabled** config.
+
 # Crafting
 
 ![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/mining_hat/crafting.png)
