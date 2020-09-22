@@ -17,7 +17,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 
 All included hats can be dyed, configured and disabled.
 
-All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. The Curios head is not added by this mod by default, but it can be added with the config *curiosAddHeadSlot* (since 1.8.4), [by yourself](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users) or by other mods.
+All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. The Curios head is not added by this mod by default, but it can be added with the config **curiosAddHeadSlot** (since 1.8.4), [by yourself](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users) or by other mods.
 
 All hats can be placed into the head slot of [Baubles Reborn mod](https://www.curseforge.com/minecraft/mc-mods/baubles-reborn) since mod version 1.8.3. This can be deactivated with the config value **baublesEnabled**.
 
