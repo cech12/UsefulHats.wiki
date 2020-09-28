@@ -60,4 +60,4 @@ The following enchantment has an additional effect on this item:
 
 # Known bugs and issues
 
-- The overlay is not rendered when it is equipped in Curios head slot. (https://github.com/cech12/UsefulHats/issues/20)
+- nothing
