@@ -1,6 +1,6 @@
 ![Shulker Helmet](https://github.com/cech12/UsefulHats/blob/material/material/wiki/shulker_helmet/main.png)
 
-The **Shulker Helmet** is a useful helmet which lets rise up to the sky.
+The **Shulker Helmet** is a useful helmet which lets you rise up to the sky.
 
 # Effects
 
