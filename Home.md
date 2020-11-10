@@ -5,6 +5,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Aquanaut Helmet](Aquanaut-Helmet): Conduit Power effect for 1 minute
 * [Bunny Ears](Bunny-Ears): Jump Boost effect and eat faster
 * [Chopping Hat](Chopping-Hat): chopping is faster
+* [Ender Helmet](Ender-Helmet): teleport to defined position
 * [Halo](Halo): no monster attacks you
 * [Lucky Hat](Lucky-Hat): Luck Effect while fishing and fighting
 * [Mining Hat](Mining-Hat): mining is faster
