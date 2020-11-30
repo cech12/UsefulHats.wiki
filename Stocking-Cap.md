@@ -10,7 +10,7 @@ When on head it has no effect.
 
 # Specials
 
-The hat looks different in december:
+The hat looks different in december since mod version 1.9.1:
 
 ![Christmas Stocking Cap](https://github.com/cech12/UsefulHats/blob/material/material/wiki/stocking_cap/christmas.png)
 
