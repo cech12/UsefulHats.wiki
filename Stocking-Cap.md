@@ -8,6 +8,12 @@ The hat has no armor.
 
 When on head it has no effect.
 
+# Specials
+
+The hat looks different in december:
+
+![Christmas Stocking Cap](https://github.com/cech12/UsefulHats/blob/material/material/wiki/stocking_cap/christmas.png)
+
 # Crafting
 
 ![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/stocking_cap/crafting.png)
