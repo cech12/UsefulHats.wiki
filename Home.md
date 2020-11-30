@@ -13,7 +13,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Postman Hat](Postman-Hat): Speed effect while running
 * [Shulker Helmet](Shulker-Helmet): Levitation effect
 * [Straw Hat](Straw-Hat): Digging with a shovel (or mining with a hoe since 1.16) is faster
-* [Stocking Cap](Stocking-Cap): stylish :D
+* [Stocking Cap](Stocking-Cap): A stylish and dyable stocking cap with a christmas design in december.
 * [Wing Helmet](Wing-Helmet): Slow Falling effect while falling
 
 All included hats can be dyed, configured and disabled.
