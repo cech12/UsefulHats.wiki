@@ -18,7 +18,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 
 All included hats can be dyed and configured.
 
-## Settings File
+## Settings file
 
 ### Since 2.0.0.0
 There is a **defaultconfig** directory, where you can find it. If you change something there it has only an effect on new savegames. For existing savegames you need to go to the config directory of the savegame. 
@@ -26,7 +26,7 @@ There is a **defaultconfig** directory, where you can find it. If you change som
 ### Before 2.0.0.0
 There is a **config** directory, where you can find it. If you change something there it has only an effect after a restart.
 
-## Disabling single Hats
+## Disabling single hats
 
 ### Since 2.0.0.0
 Hats can be disabled with a datapack or with the mod CraftTweaker. 
