@@ -16,9 +16,29 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Stocking Cap](Stocking-Cap): A stylish stocking cap with a christmas design in december.
 * [Wing Helmet](Wing-Helmet): Slow Falling effect while falling
 
-All included hats can be dyed, configured and disabled.
+All included hats can be dyed and configured.
 
+## Settings File
+
+### Since 2.0.0.0
+There is a **defaultconfig** directory, where you can find it. If you change something there it has only an effect on new savegames. For existing savegames you need to go to the config directory of the savegame. 
+
+### Before 2.0.0.0
+There is a **config** directory, where you can find it. If you change something there it has only an effect after a restart.
+
+## Disabling single Hats
+
+### Since 2.0.0.0
+Hats can be disabled with a datapack or with the mod CraftTweaker. 
+
+### Before 2.0.0.0
+All hats can be disabled in the mod specific settings file.
+
+## Mod Support
+
+### Curios
 All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. The Curios head is not added by this mod by default, but it can be added with the config **curiosAddHeadSlot** (since 1.8.4), by other mods or [by yourself](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users).
 
+### Baubles
 All hats can be placed into the head slot of [Baubles Reborn mod](https://www.curseforge.com/minecraft/mc-mods/baubles-reborn) since mod version 1.8.3. This can be deactivated with the config value **baublesEnabled**.
 
