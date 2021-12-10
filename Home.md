@@ -21,7 +21,7 @@ All included hats can be dyed and configured.
 ## Settings file
 
 ### Since 2.0.0.0
-There is a **defaultconfig** directory, where you can find it. If you change something there it has only an effect on new savegames. For existing savegames you need to go to the config directory of the savegame. 
+There is a **defaultconfig** directory, where you can find it. If you change something there it has only an effect on new savegames. For existing savegames you need to go to the **serverconfig directory of the savegame**. 
 
 ### Before 2.0.0.0
 There is a **config** directory, where you can find it. If you change something there it has only an effect after a restart.
