@@ -34,11 +34,17 @@ Hats can be disabled with a datapack or with the mod CraftTweaker.
 ### Before 2.0.0.0
 All hats can be disabled in the mod specific settings file.
 
-## Mod Support
+## Curios
+All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. 
 
-### Curios
-All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. The Curios head is not added by this mod by default, but it can be added with the config **curiosAddHeadSlot** (since 1.8.4), by other mods or [by yourself](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users).
+### How to add a Curios head slot
 
-### Baubles
+The Curios head is not added by this mod by default, but it can be added by other mods or by the [Curios configuration](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users). To do this, you only need to download [this configuration file](https://github.com/cech12/UsefulHats/blob/material/material/compat/curios-server.toml) and overwrite the existing (and empty) one in **serverconfig** directory of your savegame. You can put this file also in the **defaultconfig** directory of your game to affect new savegames.
+
+**Since 2.0.1.0:** The config **curiosAddHeadSlot** was removed. To add a head slot, please use the Curios configuration. 
+
+**Before 2.0.1.0**: A head slot could be added with the config **curiosAddHeadSlot** (since 1.8.4),
+
+## Baubles
 All hats can be placed into the head slot of [Baubles Reborn mod](https://www.curseforge.com/minecraft/mc-mods/baubles-reborn) since mod version 1.8.3. This can be deactivated with the config value **baublesEnabled**.
 
