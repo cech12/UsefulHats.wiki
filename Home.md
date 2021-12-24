@@ -39,7 +39,7 @@ All hats can be placed into the head slots of [Curios mod](https://www.curseforg
 
 ### How to add a Curios head slot
 
-The Curios head is not added by this mod by default, but it can be added by other mods or by the [Curios configuration](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users). To do this, you only need to download [this configuration file](https://github.com/cech12/UsefulHats/blob/material/material/compat/curios-server.toml) and overwrite the existing (and empty) one in **serverconfig** directory of your savegame. You can put this file also in the **defaultconfig** directory of your game to affect new savegames.
+The Curios head is not added by this mod by default, but it can be added with the config **curiosAddHeadSlot** (since 1.8.4), by other mods or [by yourself](https://github.com/TheIllusiveC4/Curios/wiki/How-to-Use:-Users). The corresponding config file is called _usefulhats-common.toml_ and can be found in **config** directory of your game.
 
 **Since 2.0.1.0:** The config **curiosAddHeadSlot** was removed. To add a head slot, please use the Curios configuration. 
 
