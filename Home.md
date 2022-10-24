@@ -34,6 +34,9 @@ Hats can be disabled with a datapack or with the mod CraftTweaker.
 ### Before 2.0.0.0
 All hats can be disabled in the mod specific settings file.
 
+## Lucent
+The Mining Hat uses the light effect of [Lucent mod](https://www.curseforge.com/minecraft/mc-mods/lucent), if it is installed. (Since 1.19.2-3.0.2.0)
+
 ## Curios
 All hats can be placed into the head slots of [Curios mod](https://www.curseforge.com/minecraft/mc-mods/curios) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. 
 
