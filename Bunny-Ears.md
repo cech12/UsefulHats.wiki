@@ -30,8 +30,6 @@ The **Bunny Ears** get damage while wearing them. At every tick there is a 5% ch
 
 The **Bunny Ears** loose also a durability point after eating something.
 
-Damaging can be enabled/disabled with the **bunnyEarsDamageEnabled** config.
-
 # Repairing
 
 The ears can be repaired with [rabbit hides](https://minecraft.gamepedia.com/Rabbit_Hide) or [carrots](https://minecraft.gamepedia.com/Carrot) using an [anvil](https://minecraft.gamepedia.com/Anvil).
