@@ -20,8 +20,6 @@ To craft **Bunny Ears** you need four [Rabbit Hides](https://minecraft.gamepedia
 
 Collecting a [Rabbit Hide](https://minecraft.gamepedia.com/Rabbit_Hide) or a [Carrot](https://minecraft.gamepedia.com/Carrot) unlocks the recipe in vanilla recipe book.
 
-The crafting recipe can be enabled/disabled with the **bunnyEarsEnabled** config.
-
 # Durability
 
 The ears have a durability of 600 (configurable) but it gets no damage when player is attacked.
@@ -29,6 +27,8 @@ The ears have a durability of 600 (configurable) but it gets no damage when play
 The **Bunny Ears** get damage while wearing them. At every tick there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Jump Boost](https://minecraft.gamepedia.com/Jump_Boost) effect was activated by an other source like a potion the ears loose no durability.
 
 The **Bunny Ears** loose also a durability point after eating something.
+
+Damaging can be enabled/disabled with the **bunnyEarsDamageEnabled** config.
 
 # Repairing
 
