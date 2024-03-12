@@ -24,8 +24,6 @@ To craft the **Mining Hat** you need one [Glowstone Dust](https://minecraft.game
 
 Collecting a [Glowstone Dust](https://minecraft.gamepedia.com/Glowstone_Dust) or a [Gold Ingot](https://minecraft.gamepedia.com/Gold_Ingot) unlocks the recipe in vanilla recipe book.
 
-Since version 1.5.0 the crafting recipe can be enabled/disabled with the **miningHatEnabled** config.
-
 # Durability
 
 The hat has a durability of 450 (configurable since 1.7.0) but it gets no damage when player is attacked.
