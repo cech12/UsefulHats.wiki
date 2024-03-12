@@ -24,8 +24,6 @@ To craft the **Lucky Hat** you need one [Rabbit's Foot](https://minecraft.gamepe
 
 Collecting a [Rabbit's Foot](https://minecraft.gamepedia.com/Rabbit%27s_Foot) unlocks the recipe in vanilla recipe book.
 
-Since version 1.5.0 the crafting recipe can be enabled/disabled with the **luckyHatEnabled** config.
-
 # Durability
 
 The hat has a durability of 300 (configurable since 1.7.0) but it gets no damage when player is attacked.
