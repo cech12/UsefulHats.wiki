@@ -18,11 +18,9 @@ But you have a limited view, because a GUI overlay is rendered like with a [pump
 
 ![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/aquanaut_helmet/crafting.png)
 
-To craft the **Aquanaut Helmet** you need a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell), a [Glass Pane](https://minecraft.gamepedia.com/Glass_Pane) (every color) and four [Scutes](https://minecraft.gamepedia.com/Scute). 
+To craft the **Aquanaut Helmet** you need a [Turtle Shell](https://minecraft.wiki/w/Turtle_Shell), a [Glass Pane](https://minecraft.wiki/w/Glass_Pane) (every color) and four [Turtle Scutes](https://minecraft.wiki/w/Turtle_Scute). 
 
-Collecting a [Turtle Shell](https://minecraft.gamepedia.com/Turtle_Shell) unlocks the recipe in vanilla recipe book.
-
-Since version 1.5.0 the crafting recipe can be enabled/disabled with the **aquanautHelmetEnabled** config.
+Collecting a [Turtle Shell](https://minecraft.wiki/w/Turtle_Shell) unlocks the recipe in vanilla recipe book.
 
 # Durability
 
@@ -34,7 +32,7 @@ Since version 1.5.0 damaging can be enabled/disabled with the **aquanautHelmetDa
 
 # Repairing
 
-The helmet can be repaired with [scutes](https://minecraft.gamepedia.com/Scute) using an [anvil](https://minecraft.gamepedia.com/Anvil).
+The helmet can be repaired with [Turtle Scutes](https://minecraft.wiki/w/Turtle_Scute) using an [anvil](https://minecraft.wiki/w/Anvil).
 
 # Enchantments
 
