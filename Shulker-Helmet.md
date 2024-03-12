@@ -20,8 +20,6 @@ To craft the **Shulker Helmet** you need four [Phantom Membranes](https://minecr
 
 Collecting a [Shulker Shell](https://minecraft.gamepedia.com/Shulker_Shell) unlocks the recipe in vanilla recipe book.
 
-The crafting recipe can be enabled/disabled with the **shulkerHelmetEnabled** config.
-
 # Durability
 
 The hat has a durability of 600 (configurable) but it gets no damage when player is attacked.
