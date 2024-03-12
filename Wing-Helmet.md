@@ -22,8 +22,6 @@ To craft the **Wing Helmet** you need two [Feathers](https://minecraft.gamepedia
 
 Collecting a [Feather](https://minecraft.gamepedia.com/Feather) or a [Phantom Membrane](https://minecraft.gamepedia.com/Phantom_Membrane) unlocks the recipe in vanilla recipe book.
 
-Since version 1.5.0 the crafting recipe can be enabled/disabled with the **wingHelmetEnabled** config.
-
 **Before 1.6.0**
 
 ![old Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/wing_helmet/crafting_old.png)
