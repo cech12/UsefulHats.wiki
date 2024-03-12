@@ -18,8 +18,6 @@ To craft the **Halo** you need four [Glowstone Dust](https://minecraft.gamepedia
 
 Collecting a [Nether Star](https://minecraft.gamepedia.com/Glowstone_Dust) unlocks the recipe in vanilla recipe book.
 
-Since version 1.5.0 the crafting recipe can be enabled/disabled with the **haloEnabled** config.
-
 # Durability
 
 The hat has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked.
