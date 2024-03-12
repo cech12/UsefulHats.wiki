@@ -12,7 +12,7 @@ When on head while out of water, the player receives the [Conduit Power](https:/
 
 ![GUI Overlay](https://github.com/cech12/UsefulHats/blob/material/material/wiki/aquanaut_helmet/effect1.png)
 
-But you have a limited view, because a GUI overlay is rendered like with a [pumpkin on head](https://minecraft.gamepedia.com/File:Pumpkin_Head_Inside.png). 
+But you have a limited view, because a GUI overlay is rendered like with a [pumpkin on head](https://minecraft.wiki/w/Carved_Pumpkin#/media/File:Pumpkin_blur.png). 
 
 # Crafting
 
