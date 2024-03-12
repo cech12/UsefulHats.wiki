@@ -16,8 +16,6 @@ To craft the **Mushroom Hat** you need five [red or brown mushroom cap blocks](h
 
 Collecting a [red or brown mushroom cap block](https://minecraft.gamepedia.com/Mushroom_Block) or a [mushroom](https://minecraft.gamepedia.com/Mushroom) unlocks the recipe in vanilla recipe book.
 
-The crafting recipe can be enabled/disabled with the **mushroomHatEnabled** config.
-
 # Durability
 
 The hat has a durability of 80 (configurable) but it gets no damage when player is attacked.
