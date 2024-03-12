@@ -24,8 +24,6 @@ To craft the **Postman Hat** you need four [Lapis Lazuli](https://minecraft.game
 
 Collecting [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) or a [Gold Nugget](https://minecraft.gamepedia.com/Gold_Nugget) unlocks the recipe in vanilla recipe book.
 
-Since version 1.5.0 the crafting recipe can be enabled/disabled with the **postmanHatEnabled** config.
-
 # Durability
 
 The hat has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked.
