@@ -18,8 +18,6 @@ To craft the **Ender Helmet** you need five [Ender Pearls](https://minecraft.gam
 
 Collecting an [Ender Pearl](https://minecraft.gamepedia.com/Ender_Pearl) unlocks the recipe in vanilla recipe book.
 
-The crafting recipe can be enabled/disabled with the **enderHelmetEnabled** config.
-
 # Durability
 
 The helmet has a durability of 80 (configurable) but it gets no damage when player is attacked.
