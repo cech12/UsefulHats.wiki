@@ -28,13 +28,13 @@ The Fabric / Quilt version needs the following mods:
 - Cloth Config API ([Github](https://github.com/shedaniel/cloth-config), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/cloth-config), [Modrinth](https://modrinth.com/mod/cloth-config))
 
 ### Lucent
-The [Mining Hat](Mining-Hat) uses the light effect of Lucent mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/lucent), [Modrinth](https://modrinth.com/mod/lucent](https://modrinth.com/mod/lucent))), if it is installed. (Since 1.19.2-3.0.2.0)
+The [Mining Hat](Mining-Hat) uses the light effect of Lucent mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/lucent), [Modrinth](https://modrinth.com/mod/lucent](https://modrinth.com/mod/lucent)), if it is installed. (Since 1.19.2-3.0.2.0)
 
 ### Trinkets
-All hats can be placed into the head/hat slots of Trinkets mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/trinkets), [Modrinth](https://modrinth.com/mod/trinkets](https://modrinth.com/mod/trinkets))) since 5.1.1.0. The head/hat slot is added by this mod by default, but it can be changed or removed by datapacks.
+All hats can be placed into the head/hat slots of Trinkets mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/trinkets), [Modrinth](https://modrinth.com/mod/trinkets](https://modrinth.com/mod/trinkets)) since 5.1.1.0. The head/hat slot is added by this mod by default, but it can be changed or removed by datapacks.
 
 ### Curios
-All hats can be placed into the head slots of Curios mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/curios), [Modrinth](https://modrinth.com/mod/curios](https://modrinth.com/mod/curios))) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. 
+All hats can be placed into the head slots of Curios mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/curios), [Modrinth](https://modrinth.com/mod/curios](https://modrinth.com/mod/curios)) since mod version 1.7.0. This can be deactivated with the config value **curiosEnabled**. 
 
 ***How to add a Curios head slot***
 
