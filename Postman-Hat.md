@@ -28,7 +28,7 @@ Collecting [Lapis Lazuli](https://minecraft.gamepedia.com/Lapis_Lazuli) or a [Go
 
 The hat has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
-The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat looses no durability.
+The **Postman Hat** gets damage while running. At every tick when running there is a 5% chance to loose one durability point. So in average it looses every second one durability point. Since 5.1.1.0 the durability calculation is not chance based and it looses one durability point each second. When [Speed](https://minecraft.gamepedia.com/Speed) effect was activated by an other source like a potion the hat looses no durability. 
 
 Since version 1.5.0 damaging can be enabled/disabled with the **postmanHatDamageEnabled** config.
 
