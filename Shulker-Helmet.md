@@ -24,7 +24,7 @@ Collecting a [Shulker Shell](https://minecraft.gamepedia.com/Shulker_Shell) unlo
 
 The hat has a durability of 600 (configurable) but it gets no damage when player is attacked.
 
-The **Shulker Helmet** gets damage while wearing it. At every tick there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Levitation](https://minecraft.gamepedia.com/Levitation) effect was activated by an other source like a [Shulker](https://minecraft.gamepedia.com/Shulker) the hat looses no durability.
+The **Shulker Helmet** gets damage while wearing it. At every tick there is a 5% chance to loose one durability point. So in average it looses every second one durability point. Since 5.1.1.0 the durability calculation is not chance based and it looses one durability point each second. When [Levitation](https://minecraft.gamepedia.com/Levitation) effect was activated by an other source like a [Shulker](https://minecraft.gamepedia.com/Shulker) the hat looses no durability.
 
 Damaging can be enabled/disabled with the **shulkerHelmetDamageEnabled** config.
 
