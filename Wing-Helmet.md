@@ -30,7 +30,7 @@ Collecting a [Feather](https://minecraft.gamepedia.com/Feather) or a [Phantom Me
 
 The helmet has a durability of 600 (configurable since 1.7.0) but it gets no damage when player is attacked.
 
-The **Wing Helmet** gets damage when the player is not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat looses no durability.
+The **Wing Helmet** gets damage when the player is not on the ground. At every tick when in the air there is a 5% chance to loose one durability point. So in average it looses every second one durability point. Since 5.1.1.0 the durability calculation is not chance based and it looses one durability point each second. When [Slow Falling](https://minecraft.gamepedia.com/Slow_Falling) was activated by a potion the hat looses no durability.
 
 Since version 1.5.0 damaging can be enabled/disabled with the **wingHelmetDamageEnabled** config.
 
