@@ -28,7 +28,7 @@ Damaging can be enabled/disabled with the **bunnyEarsDamageEnabled** config.
 
 The ears have a durability of 450 (configurable) but it gets no damage when player is attacked.
 
-The **Bunny Ears** loose durability point after each jump (when the ears are causing the [Jump Boost](https://minecraft.gamepedia.com/Jump_Boost) effect) or after eating something.
+The **Bunny Ears** loose a durability point after each jump (when the ears are causing the [Jump Boost](https://minecraft.gamepedia.com/Jump_Boost) effect) or after eating something.
 
 ### before 5.1.2.0
 
