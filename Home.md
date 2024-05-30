@@ -7,7 +7,7 @@ This is a **Minecraft Forge mod** which adds some useful hats to the game.
 * [Chopping Hat](Chopping-Hat): chopping is faster
 * [Ender Helmet](Ender-Helmet): teleport to defined position
 * [Halo](Halo): no monster attacks you
-* [Lucky Hat](Lucky-Hat): Luck Effect while fishing and fighting
+* [Lucky Hat](Lucky-Hat): Luck effect
 * [Mining Hat](Mining-Hat): mining is faster
 * [Mushroom Hat](Mushroom-Hat): eat automatically when hungry
 * [Postman Hat](Postman-Hat): Speed effect while running
