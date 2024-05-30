@@ -54,7 +54,7 @@ There is a **config** directory, where you can find it. If you change something 
 ## Disabling single hats
 
 ### Since 2.0.0.0
-Hats can be disabled with a datapack or with the mod CraftTweaker. 
+Hats can be disabled with a datapack or with the mod CraftTweaker, KubeJS or other similar mods. 
 
 ### Before 2.0.0.0
 All hats can be disabled in the mod specific settings file.
