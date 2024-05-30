@@ -30,6 +30,21 @@ The hat can be repaired with [red or brown mushroom cap blocks](https://minecraf
 
 # Enchantments
 
+## Since 1.20.6-5.2.0.0
+
+The following enchantments act like in vanilla and are available for this helmet:
+
+| Name | Max Level | Description |
+| --- | --- | --- |
+| [Unbreaking](https://minecraft.gamepedia.com/Unbreaking) | III |  |
+| [Mending](https://minecraft.gamepedia.com/Mending) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Curse of Binding](https://minecraft.gamepedia.com/Curse_of_Binding) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+| [Curse of Vanishing](https://minecraft.gamepedia.com/Curse_of_Vanishing) | I | Only available using an [enchanted book](https://minecraft.gamepedia.com/Enchanted_Book) and an [anvil](https://minecraft.gamepedia.com/Anvil) |
+
+All other vanilla [helmet enchantments](https://minecraft.gamepedia.com/Helmet#Enchantments) are disabled for this helmet. 
+
+## Before 1.20.6-5.2.0.0
+
 The following enchantments act like in vanilla and are available for this hat:
 
 | Name | Max Level | Description |
