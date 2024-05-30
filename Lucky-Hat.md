@@ -6,15 +6,25 @@ The **Lucky Hat** is a useful hat which lets you have luck.
 
 The hat has no armor.
 
+When [Luck](https://minecraft.gamepedia.com/Luck) or [Bad Luck](https://minecraft.gamepedia.com/Bad_Luck) were activated by another source the hat will not add these effects.
+
+## Luck
+
 ![Luck](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/effect0.png)
 
+### Since 1.20.6-5.2.0.0
+
+When on head while you get [Luck](https://minecraft.gamepedia.com/Luck) effect. It can be increased with [Efficiency](https://minecraft.gamepedia.com/Efficiency) enchantment (see enchantment section).
+
+### Before 1.20.6-5.2.0.0
+
 When on head while holding an [axe](https://minecraft.gamepedia.com/Axe), [sword](https://minecraft.gamepedia.com/Pickaxe) or [fishing rod](https://minecraft.gamepedia.com/Fishing_Rod) you get [Luck](https://minecraft.gamepedia.com/Luck) effect. It can be increased with [Luck of the Sea](https://minecraft.gamepedia.com/Luck_of_the_Sea) and [Looting](https://minecraft.gamepedia.com/Looting) enchantment (see enchantment section).
+
+## Bad Luck
 
 ![Bad Luck](https://github.com/cech12/UsefulHats/blob/material/material/wiki/lucky_hat/effect1.png)
 
 After [catching a fish](https://minecraft.gamepedia.com/Fishing#Catching_fish) or killing an [entity](https://minecraft.gamepedia.com/Entity) you get instead a [Bad Luck](https://minecraft.gamepedia.com/Luck) effect for 10 seconds. Since version 1.5.0 the effect can be enabled/disabled with the **luckyHatUnluckEnabled** config.
-
-When [Luck](https://minecraft.gamepedia.com/Luck) or [Bad Luck](https://minecraft.gamepedia.com/Bad_Luck) was activated by another source the hat will not add its effects. 
 
 # Crafting
 
