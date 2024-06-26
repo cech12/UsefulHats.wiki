@@ -37,7 +37,7 @@ All hats can be placed into the head/hat slots of Trinkets mod ([Curseforge](htt
 All hats can be placed into the hat slot of Accessories mod ([Github](https://github.com/wisp-forest/accessories/), [Modrinth](https://modrinth.com/mod/accessories)) since 1.21-6.0.2.0. The hat slot is added by this mod by default, but it can be changed or removed by datapacks.
 
 ### Baubles 2
-All hats can be placed into the head slot of Baubles 2 mod ([Github](https://github.com/Tanticle/baubles), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/baubles-2/files/5463365/additional-files), [Modrinth](https://modrinth.com/mod/baubles-2)) since 1.21-6.0.1.0.
+All hats can be placed into the head slot of Baubles 2 mod ([Github](https://github.com/Tanticle/baubles), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/baubles-2), [Modrinth](https://modrinth.com/mod/baubles-2)) since 1.21-6.0.1.0.
 
 ### Curios
 All hats can be placed into the head slots of Curios mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/curios), [Modrinth](https://modrinth.com/mod/curios)) since mod version 1.7.0. This could be deactivated with the config value **isCuriosEnabled**. In 1.20.4-5.0.0.0 this config option was removed, because the corresponding Curios item tag could be changed to deactivate this behaviour. Since 1.20.6-5.2.0.0 one Curios head slot is added by default. Since 1.21-6.0.0.0 Curios  is not supported any longer, because it does not get updates for Minecraft 1.21 or later.
