@@ -34,7 +34,10 @@ The [Mining Hat](Mining-Hat) uses the light effect of Lucent mod ([Curseforge](h
 All hats can be placed into the head/hat slots of Trinkets mod ([Curseforge](https://www.curseforge.com/minecraft/mc-mods/trinkets), [Modrinth](https://modrinth.com/mod/trinkets)) since 1.20.4-5.1.1.0. The head/hat slot is added by this mod by default, but it can be changed or removed by datapacks.
 
 ### Accessories
-All hats can be placed into the hat slot of Accessories mod ([Github](https://github.com/wisp-forest/accessories/), [Modrinth](https://modrinth.com/mod/accessories)) since 1.21-6.0.2.0. The hat slot is added by this mod by default, but it can be changed or removed by datapacks.
+All hats can be placed into the hat slot of Accessories mod ([Github](https://github.com/wisp-forest/accessories/), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/accessories), [Modrinth](https://modrinth.com/mod/accessories)) since 1.21-6.0.2.0. The hat slot is added by this mod by default, but it can be changed or removed by datapacks.
+
+### Curios Continuation
+All hats can be placed into the head slot of Curios Continuation mod ([GitHub](https://github.com/SSKirillSS/Curios), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/curios-continuation), [Modrinth](https://modrinth.com/mod/curios-continuation)) since 1.21-6.1.1.0. The head slot is added by this mod by default, but it can be changed or removed by datapacks.
 
 ### Baubles 2
 All hats can be placed into the head slot of Baubles 2 mod ([Github](https://github.com/Tanticle/baubles), [Curseforge](https://www.curseforge.com/minecraft/mc-mods/baubles-2), [Modrinth](https://modrinth.com/mod/baubles-2)) since 1.21-6.0.1.0.
