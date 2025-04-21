@@ -10,6 +10,10 @@ When on head no monster except bosses attacks you. But beware of the [Nether](ht
 * before MC 1.16: All [Zombie Pigmen](https://minecraft.gamepedia.com/Zombie_Pigman) will attack you.
 * since MC 1.16: All [Zombified Piglins](https://minecraft.gamepedia.com/Zombified_Piglin) will attack you.
 
+The Nether is detected by the dimension parameters:
+* "ultrawarm" and "piglinsafe" must be enabled (since 1.21.1-6.5.1.1, 1.20.6-5.2.0.3, 1.20.4-5.1.3.2, 1.20.1-4.2.0.1)
+* "respawnAnchorWorks" must be enabled for the dimension (before)
+
 # Crafting
 
 ![Crafting](https://github.com/cech12/UsefulHats/blob/material/material/wiki/halo/crafting.png)
